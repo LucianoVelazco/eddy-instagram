@@ -94,7 +94,8 @@ real de la plataforma, súbela a `demos/` y pon su ruta en esa columna. Detalle 
 
 1. **Miércoles:** llega un PR "Piezas para aprobar" con todo lo de la semana siguiente.
 2. **Tú revisas** cada pieza: mira el reel, lee el texto y marca la lista *Revisar*.
-   - Para **frenar** una pieza: en el PR edita `calendario/calendario.csv` y cambia su estado a `pausado`.
+   - Para **frenar** una pieza: en el PR borra su archivo `calendario/aprobaciones/<id>.txt`. Si el PR ya está aprobado, cambia su estado a `pausado` en `calendario/calendario.csv` (en `main`).
+   - El PR no toca `calendario.csv`: la aprobación va en esos archivos aparte, así nunca choca con lo que la publicación escribe en el calendario. Por eso una pieza aprobada sigue diciendo `pendiente` hasta que se publica.
    - Para **corregir** un guion o un copy: edita `contenido/<id>.json` en `main`, cierra el PR y vuelve a
      correr *1 · Generar piezas* con ese id y **forzar** marcado.
 3. **Haces merge** del PR. Desde ese momento, las piezas quedan **aprobadas**.
