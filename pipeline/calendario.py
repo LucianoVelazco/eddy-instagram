@@ -12,7 +12,11 @@ CAMPOS = ["id", "fecha", "hora", "formato", "pilar", "modulo", "bondad", "titulo
           "estado", "intentos", "media_id", "permalink", "notas"]
 LIMA = timezone(timedelta(hours=-5))  # Perú no usa horario de verano
 
-# Estados: pendiente -> aprobado (al hacer merge del PR) -> publicado | error | pausado | vencido
+# Estados: pendiente -> aprobado -> publicado | error | pausado | vencido
+# La aprobación de cada semana NO cambia este archivo: el PR agrega calendario/aprobaciones/<id>.txt
+# (archivos nuevos, que nunca chocan con lo que la publicación escribe aquí). Una pieza "pendiente"
+# con su archivo de aprobación en main cuenta como aprobada. "aprobado" escrito a mano también vale.
+APROBACIONES = RAIZ / "calendario" / "aprobaciones"
 FORMATOS_REEL = {"reel_avatar", "reel_demo", "reel_faq", "reel_antes_despues"}
 FORMATOS = FORMATOS_REEL | {"carrusel", "post", "story"}
 
@@ -32,6 +36,25 @@ def guardar(filas: list[dict], ruta: Path = ARCHIVO):
         w = csv.DictWriter(f, fieldnames=CAMPOS, extrasaction="ignore")
         w.writeheader()
         w.writerows(filas)
+
+
+def archivo_aprobacion(id_: str) -> Path:
+    return APROBACIONES / f"{id_}.txt"
+
+
+def aprobada(fila: dict) -> bool:
+    """Lista para publicarse: estado "aprobado", o "pendiente" con su archivo de aprobación."""
+    if fila["estado"] == "aprobado":
+        return True
+    return fila["estado"] in ("pendiente", "") and archivo_aprobacion(fila["id"]).exists()
+
+
+def aprobar(id_: str, nota: str = ""):
+    APROBACIONES.mkdir(parents=True, exist_ok=True)
+    archivo_aprobacion(id_).write_text(
+        "Aprobada al hacer merge del PR que agregó este archivo.\n"
+        "Para frenarla antes del merge, borra este archivo en el PR.\n" + (nota + "\n" if nota else ""),
+        encoding="utf-8")
 
 
 def momento(fila: dict) -> datetime:

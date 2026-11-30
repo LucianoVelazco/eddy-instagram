@@ -72,7 +72,7 @@ def main():
     ahora = C.ahora()
     cambios = 0
     for fila in filas:
-        if fila["estado"] != "aprobado":
+        if not C.aprobada(fila):
             continue
         cuando = C.momento(fila)
         if cuando > ahora:

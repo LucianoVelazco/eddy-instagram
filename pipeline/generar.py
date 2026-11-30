@@ -6,8 +6,9 @@ Uso:
     python -m pipeline.generar --proxima-semana        # (lo usa GitHub Actions)
 
 Cada pieza queda en docs/media/<id>/ (GitHub Pages la sirve con un enlace público, que es lo que
-Instagram necesita para descargarla) y su estado pasa a "aprobado" dentro del PR: al hacer merge
-del PR, quedan aprobadas. Para frenar una pieza, cambia su estado a "pausado" en el PR antes del merge.
+Instagram necesita para descargarla) y se crea calendario/aprobaciones/<id>.txt dentro del PR: al
+hacer merge del PR, quedan aprobadas. El calendario no se toca, así el PR nunca choca con lo que
+la publicación escribe en él. Para frenar una pieza, borra su archivo de aprobación en el PR.
 """
 from __future__ import annotations
 
@@ -67,7 +68,8 @@ def _resumen(metas: list[dict], errores: list[tuple], rama: str | None) -> str:
     lineas = ["# Piezas para aprobar", "",
               "Al hacer **merge** de este PR, las piezas de abajo quedan **aprobadas** y se publicarán solas "
               "en su fecha y hora (hora de Lima).", "",
-              "- Para **frenar** una pieza: en este PR edita `calendario/calendario.csv` y cambia su estado a `pausado`.",
+              "- Para **frenar** una pieza: en este PR borra su archivo `calendario/aprobaciones/<id>.txt` "
+              "(pestaña *Files changed* → ⋯ → *Delete file*).",
               "- Para **corregir** un texto o guion: edita `contenido/<id>.json` en `main`, cierra este PR y "
               "vuelve a correr *1 · Generar piezas* con ese id.", ""]
     for m in metas:
@@ -120,18 +122,16 @@ def main():
                 continue
         if fila["estado"] == "publicado":
             continue
-        if fila["estado"] not in ("pendiente", "") and not a.forzar:
-            continue
+        if not a.forzar and (fila["estado"] not in ("pendiente", "") or C.aprobada(fila)):
+            continue  # ya aprobada (o en otro estado): no se regenera sin --forzar
         print(f"→ {fila['id']} ({fila['formato']})")
         try:
-            metas.append(generar_pieza(fila))
-            fila["estado"] = "aprobado"
-            fila["intentos"] = "0"
-            fila["notas"] = ""
+            meta = generar_pieza(fila)
+            metas.append(meta)
+            C.aprobar(fila["id"], f"Generada: {meta['generado']}")
         except Exception as e:
             traceback.print_exc()
             errores.append((fila["id"], f"{type(e).__name__}: {e}"))
-    C.guardar(filas)
     RESUMEN.parent.mkdir(exist_ok=True)
     RESUMEN.write_text(_resumen(metas, errores, a.rama), encoding="utf-8")
     print(f"Listo: {len(metas)} piezas generadas, {len(errores)} con error. Resumen en revision/RESUMEN.md")
