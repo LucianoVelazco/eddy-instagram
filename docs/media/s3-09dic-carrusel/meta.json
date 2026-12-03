@@ -1,0 +1,20 @@
+{
+  "id": "s3-09dic-carrusel",
+  "formato": "carrusel",
+  "fecha": "2026-12-09",
+  "hora": "19:00",
+  "archivos": [
+    "lamina_01.jpg",
+    "lamina_02.jpg",
+    "lamina_03.jpg",
+    "lamina_04.jpg",
+    "lamina_05.jpg",
+    "lamina_06.jpg"
+  ],
+  "texto": "Un 14 no le explica nada a tu alumno 📝\n\nEddy IA da retroalimentación personalizada en cada respuesta, al instante. Y tú ves las estadísticas del grupo para decidir qué reforzar.\n\nGuarda este post y compártelo con tu equipo docente.\n\n#EddyIA #docentes #retroalimentación #evaluación #docentesperú",
+  "hooks_alternativos": [],
+  "origen_guion": "archivo",
+  "avisos": [],
+  "duracion_s": null,
+  "generado": "2026-12-03T11:39-05:00"
+}

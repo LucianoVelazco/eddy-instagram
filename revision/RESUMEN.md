@@ -2,80 +2,77 @@
 
 Al hacer **merge** de este PR, las piezas de abajo quedan **aprobadas** y se publicarán solas en su fecha y hora (hora de Lima).
 
-- Para **frenar** una pieza: en este PR edita `calendario/calendario.csv` y cambia su estado a `pausado`.
+- Para **frenar** una pieza: en este PR borra su archivo `calendario/aprobaciones/<id>.txt` (pestaña *Files changed* → ⋯ → *Delete file*).
 - Para **corregir** un texto o guion: edita `contenido/<id>.json` en `main`, cierra este PR y vuelve a correr *1 · Generar piezas* con ese id.
 
-## 2026-11-30 19:00 · reel_faq · `s2-30nov-reel`
+## 2026-12-07 19:00 · reel_avatar · `s3-07dic-reel`
 
-<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-30nov-reel/portada.jpg" width="220">
+<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-07dic-reel/portada.jpg" width="220">
 
-[Ver el reel (35.8 s)](https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-30nov-reel/reel.mp4)
+[Ver el reel (26.4 s)](https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-07dic-reel/reel.mp4)
 
 **Texto de la publicación:**
 
 ```text
-¿La IA va a reemplazar al docente? No.
+¿Qué pregunta falló casi todo tu salón? 📊
 
-Eddy IA te entrega un resultado preliminar y tú revisas, ajustas y decides la nota final. Tú defines los criterios; la IA hace el trabajo repetitivo.
+Con Eddy IA, al terminar la corrección ves los resultados por estudiante y las estadísticas de cada grupo. Así sabes qué volver a explicar en la próxima clase.
 
-¿Tienes otra pregunta sobre Eddy? Déjala en los comentarios y te respondemos en un reel.
+Pruébalo en eddyai.lat (enlace en la bio).
 
 #EddyIA #docentes #evaluación #docentesperú #inteligenciaartificial
 ```
 
-Hooks alternativos: La pregunta que más nos hacen los profes. · ¿Quién pone la nota: tú o la IA? · Spoiler: la última palabra es tuya.
+Hooks alternativos: Tus notas te están diciendo algo. · La pregunta 4 la falló medio salón. ¿Y ahora? · Corrige y descubre qué reforzar.
 
-## 2026-12-02 19:00 · carrusel · `s2-02dic-carrusel`
+## 2026-12-09 19:00 · carrusel · `s3-09dic-carrusel`
 
-<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_01.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_02.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_03.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_04.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_05.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-02dic-carrusel/lamina_06.jpg" width="180">
+<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_01.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_02.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_03.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_04.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_05.jpg" width="180"> <img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-09dic-carrusel/lamina_06.jpg" width="180">
 
 **Texto de la publicación:**
 
 ```text
-¿El examen 40 se corrige igual que el primero? 🤔
+Un 14 no le explica nada a tu alumno 📝
 
-Con Eddy IA defines tu rúbrica una vez y se aplica igual a cada alumno. Tú revisas el resultado y decides la nota.
+Eddy IA da retroalimentación personalizada en cada respuesta, al instante. Y tú ves las estadísticas del grupo para decidir qué reforzar.
 
-Compártelo con un colega que esté en semana de exámenes.
+Guarda este post y compártelo con tu equipo docente.
 
-#EddyIA #docentes #evaluación #rúbricas #docentesperú
+#EddyIA #docentes #retroalimentación #evaluación #docentesperú
 ```
 
-## 2026-12-04 19:00 · reel_demo · `s2-04dic-reel`
+## 2026-12-11 19:00 · reel_demo · `s3-11dic-reel`
 
-<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-04dic-reel/portada.jpg" width="220">
+<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-11dic-reel/portada.jpg" width="220">
 
-[Ver el reel (29.5 s)](https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-04dic-reel/reel.mp4)
+[Ver el reel (26.0 s)](https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-11dic-reel/reel.mp4)
 
 **Texto de la publicación:**
 
 ```text
-Dos respuestas distintas, la misma idea. ¿Las dos están bien? ✅
+¿Lo escribió tu alumno o una IA? 🤖
 
-Eddy IA hace análisis semántico: evalúa el sentido de la respuesta, no solo las palabras exactas de tu clave. Y siempre puedes revisar y ajustar.
+Eddy IA te muestra qué porcentaje del trabajo parece hecho con inteligencia artificial. Úsalo como una señal para revisar y conversar, no como una prueba definitiva.
 
-Escríbenos DEMO por mensaje directo para verlo con tus propios exámenes.
+Pruébalo en eddyai.lat (enlace en la bio).
 
 #EddyIA #docentes #evaluación #docentesperú #inteligenciaartificial
 ```
 
-Hooks alternativos: Respondió bien, pero con otras palabras. · ¿La IA solo busca palabras clave? No. · La clave decía una cosa, el alumno escribió otra.
+Hooks alternativos: Ese ensayo suena demasiado perfecto. · ¿Cómo saber si un trabajo se hizo con IA? · La IA también ayuda a detectar IA.
 
-## 2026-12-05 10:00 · post · `s2-05dic-post`
+## 2026-12-12 10:00 · post · `s3-12dic-post`
 
-<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261125-1807/docs/media/s2-05dic-post/post.jpg" width="180">
+<img src="https://raw.githubusercontent.com/LucianoVelazco/eddy-instagram/piezas/20261203-1138/docs/media/s3-12dic-post/post.jpg" width="180">
 
 **Texto de la publicación:**
 
 ```text
-Si tú lo entiendes sin esfuerzo, la IA también 💡
+¿Tu curso es de números, de letras o de ambos? 📐📚
 
-Tres consejos para que Eddy IA corrija mejor:
-1. Una clave de respuesta clara y ordenada.
-2. Espacio para cada respuesta en el examen.
-3. Fotos o escaneos nítidos, con buena luz.
+Eddy IA corrige textos, cálculos y gráficos, en preguntas abiertas y cerradas. Solo necesitas tu rúbrica o el examen resuelto.
 
-Guarda este post para tu próxima evaluación.
+Cuéntanos en los comentarios qué curso enseñas.
 
-#EddyIA #docentes #tipsdocentes #evaluación
+#EddyIA #docentes #evaluación #docentesperú
 ```

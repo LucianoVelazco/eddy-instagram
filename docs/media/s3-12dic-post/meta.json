@@ -1,0 +1,15 @@
+{
+  "id": "s3-12dic-post",
+  "formato": "post",
+  "fecha": "2026-12-12",
+  "hora": "10:00",
+  "archivos": [
+    "post.jpg"
+  ],
+  "texto": "¿Tu curso es de números, de letras o de ambos? 📐📚\n\nEddy IA corrige textos, cálculos y gráficos, en preguntas abiertas y cerradas. Solo necesitas tu rúbrica o el examen resuelto.\n\nCuéntanos en los comentarios qué curso enseñas.\n\n#EddyIA #docentes #evaluación #docentesperú",
+  "hooks_alternativos": [],
+  "origen_guion": "archivo",
+  "avisos": [],
+  "duracion_s": null,
+  "generado": "2026-12-03T11:39-05:00"
+}
