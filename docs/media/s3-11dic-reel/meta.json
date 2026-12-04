@@ -1,0 +1,20 @@
+{
+  "id": "s3-11dic-reel",
+  "formato": "reel_demo",
+  "fecha": "2026-12-11",
+  "hora": "19:00",
+  "archivos": [
+    "reel.mp4",
+    "portada.jpg"
+  ],
+  "texto": "¿Lo escribió tu alumno o una IA? 🤖\n\nEddy IA te muestra qué porcentaje del trabajo parece hecho con inteligencia artificial. Úsalo como una señal para revisar y conversar, no como una prueba definitiva.\n\nPruébalo en eddyai.lat (enlace en la bio).\n\n#EddyIA #docentes #evaluación #docentesperú #inteligenciaartificial",
+  "hooks_alternativos": [
+    "Ese ensayo suena demasiado perfecto.",
+    "¿Cómo saber si un trabajo se hizo con IA?",
+    "La IA también ayuda a detectar IA."
+  ],
+  "origen_guion": "archivo",
+  "avisos": [],
+  "duracion_s": 26.0,
+  "generado": "2026-12-03T11:39-05:00"
+}
