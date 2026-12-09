@@ -1,0 +1,20 @@
+{
+  "id": "s4-18dic-reel",
+  "formato": "reel_demo",
+  "fecha": "2026-12-18",
+  "hora": "19:00",
+  "archivos": [
+    "reel.mp4",
+    "portada.jpg"
+  ],
+  "texto": "Eddy IA también te ayuda a preparar tus clases 🎓\n\nEscribes el tema y Eddy crea un set de diapositivas que tú revisas y ajustas a tu estilo.\n\nPruébalo en eddyai.lat (enlace en la bio).\n\n#EddyIA #docentes #planificación #inteligenciaartificial #docentesperú",
+  "hooks_alternativos": [
+    "Tu próxima clase, lista en minutos.",
+    "¿Todavía armas tus diapositivas desde cero?",
+    "Eddy no solo corrige."
+  ],
+  "origen_guion": "archivo",
+  "avisos": [],
+  "duracion_s": 26.3,
+  "generado": "2026-12-09T13:46-05:00"
+}

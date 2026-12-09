@@ -1,0 +1,3 @@
+Aprobada al hacer merge del PR que agregó este archivo.
+Para frenarla antes del merge, borra este archivo en el PR.
+Generada: 2026-12-09T13:46-05:00
