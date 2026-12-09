@@ -1,0 +1,20 @@
+{
+  "id": "s4-19dic-reel",
+  "formato": "reel_antes_despues",
+  "fecha": "2026-12-19",
+  "hora": "10:00",
+  "archivos": [
+    "reel.mp4",
+    "portada.jpg"
+  ],
+  "texto": "Este fin de año, que tus vacaciones empiecen antes 🎄\n\nCon Eddy IA subes tus exámenes, defines tus criterios y revisas el resultado. Ahorra hasta un 90% de tu tiempo de evaluación.\n\nEscríbenos DEMO por mensaje directo antes de tus exámenes finales.\n\n#EddyIA #docentes #evaluación #docentesperú #inteligenciaartificial",
+  "hooks_alternativos": [
+    "Así cerré el año sin noches de corrección.",
+    "Fin de año: tú o la pila de exámenes.",
+    "Que diciembre no se te vaya corrigiendo."
+  ],
+  "origen_guion": "archivo",
+  "avisos": [],
+  "duracion_s": 27.5,
+  "generado": "2026-12-09T13:47-05:00"
+}
