@@ -1,10 +1,11 @@
-# Reporte de métricas · 2026-12-21
+# Reporte de métricas · 2026-12-28
 
-16 publicaciones medidas. Ordenadas por alcance.
+17 publicaciones medidas. Ordenadas por alcance.
 
 | Pieza | Formato | Pilar | Alcance | Reproducciones | Guardados | Compartidos | Me gusta | Comentarios | Interacciones |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
 | [s2-04dic-reel](https://www.instagram.com/reel/Dgjvj4jplgu/) | reel_demo | Corrección justa | 101 | 114 | 0 | 0 | 3 | 0 | 3 |
+| [s5-21dic-reel](https://www.instagram.com/reel/DhOvHghhQut/) | reel_demo | Más que corregir | 101 | 116 | 1 | 0 | 0 | 0 | 1 |
 | [s1-27nov-reel](https://www.instagram.com/reel/DgRHqvttQfZ/) | reel_demo | Tiempo devuelto | 95 | 115 | 0 | 0 | 1 | 0 | 2 |
 | [s2-30nov-reel](https://www.instagram.com/reel/DgZyi7GABZx/) | reel_faq | Corrección justa | 38 | 46 | 0 | 0 | 0 | 0 | 0 |
 | [s3-11dic-reel](https://www.instagram.com/reel/Dg1yMUDt65W/) | reel_demo | Datos para enseñar mejor | 32 | 40 | 0 | 0 | 0 | 0 | 0 |
@@ -25,10 +26,10 @@
 
 | Pilar | Piezas | Alcance medio | Guardados medios | Compartidos medios |
 |---|---:|---:|---:|---:|
+| Más que corregir | 3 | 39 | 0.3 | 0.0 |
 | Corrección justa | 4 | 37 | 0.0 | 0.0 |
 | Tiempo devuelto | 5 | 22 | 0.0 | 0.0 |
 | Datos para enseñar mejor | 4 | 10 | 0.0 | 0.0 |
-| Más que corregir | 2 | 8 | 0.0 | 0.0 |
 | Instituciones | 1 | 4 | 0.0 | 0.0 |
 
 Regla del pipeline: el pilar con mejor promedio gana un espacio más en el calendario del mes siguiente.
